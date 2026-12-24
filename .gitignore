@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.h5oina
+*.h5
+*.npz
+.ipynb_checkpoints/
+.venv/
+ebsd_output/
+ipf_output/
+ipf_key_output/
+*_screening*/
+*_ipf*/
+*_key*/
+*_validation.json
+rotation_validation.json
+results/
