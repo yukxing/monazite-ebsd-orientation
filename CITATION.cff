@@ -7,6 +7,9 @@ authors:
     given-names: Yukun
     affiliation: The University of Melbourne
 version: "1.1.0"
+date-released: 2026-12-24
+doi: "10.5281/zenodo.25592375"
+repository-code: "https://github.com/yukxing/monazite-ebsd-orientation"
 license: MIT
 abstract: "A Python tool for screening crystallographic plane orientations of polished monazite surfaces from indexed Oxford H5OINA EBSD data, with optional IPF maps and colour keys."
 keywords:
