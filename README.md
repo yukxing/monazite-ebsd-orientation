@@ -1,5 +1,7 @@
 # Monazite EBSD Orientation
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25592375.svg)](https://doi.org/10.5281/zenodo.25592375)
+
 **Version 1.1.0 · Yukun Xing, The University of Melbourne**
 
 A Python tool for screening the crystallographic orientation of polished monazite surfaces using indexed electron backscatter diffraction (EBSD) data in the Oxford Instruments H5OINA format.
@@ -129,7 +131,7 @@ See [VALIDATION.md](VALIDATION.md) for the scope of the checks and instructions 
 
 ## Citation
 
-If this software is used in research, please cite the specific version using [CITATION.cff](CITATION.cff). A software archive DOI may be added once available.
+If this software is used in research, please cite the specific version using [CITATION.cff](CITATION.cff). The Zenodo archive (https://doi.org/10.5281/zenodo.25592375) provides persistent access to the software and version-specific citation information.
 
 ## Acknowledgements
 
