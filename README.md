@@ -1,6 +1,6 @@
 # Monazite EBSD Orientation
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25592375.svg)](https://doi.org/10.5281/zenodo.25592375)
+[![DOI](https://zenodo.org/badge/github/1509734818.svg)](https://doi.org/10.5281/zenodo.25592374)
 
 **Version 1.1.0 · Yukun Xing, The University of Melbourne**
 
@@ -131,7 +131,7 @@ See [VALIDATION.md](VALIDATION.md) for the scope of the checks and instructions 
 
 ## Citation
 
-If this software is used in research, please cite the specific version using [CITATION.cff](CITATION.cff). The Zenodo archive (https://doi.org/10.5281/zenodo.25592375) provides persistent access to the software and version-specific citation information.
+If this software is used in research, please cite the specific version used. For v1.1.0: Xing, Y. (2026). *Monazite EBSD Orientation* (v1.1.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25592375. See [CITATION.cff](CITATION.cff). The [concept DOI](https://doi.org/10.5281/zenodo.25592374) identifies all versions of the software.
 
 ## Acknowledgements
 
